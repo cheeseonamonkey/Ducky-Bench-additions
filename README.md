@@ -91,3 +91,5 @@ Each run creates an ignored folder under `runs/` with:
 ## One honest caveat
 
 This makes reproducible candidate outputs, not official Ducky Bench Elo. The public site lets people vote but does not expose a public model-import API or its complete original generation setup. If you want an official addition, send the maintainer the ZIP along with the exact model IDs and settings.
+
+<img src="https://cheeseonamonkey.goatcounter.com/count?p=/readme/Ducky-Bench-additions" alt="">
